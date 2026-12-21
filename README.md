@@ -21,3 +21,11 @@ TaskFlow/
 ├── server/          # Express + Mongoose REST API
 ├── .gitignore
 └── README.md
+
+## Screenshots
+
+### Dark Mode
+![TaskFlow Dark Mode](screenshots/dark-mode.png)
+
+### Light Mode
+![TaskFlow Light Mode](screenshots/light-mode.png)
